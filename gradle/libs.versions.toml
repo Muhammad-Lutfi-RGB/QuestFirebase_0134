@@ -40,4 +40,5 @@ coroutlines-play-service = { module = "org.jetbrains.kotlinx:kotlins-coroutlines
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+google-services = { id = "com.google.gms.google-services", version = "4.6.0"}
 
