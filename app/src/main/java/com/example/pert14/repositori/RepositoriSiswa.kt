@@ -8,3 +8,8 @@ interface RepositoriSiswa {
     suspend fun editSatuSiswa(siswa: Siswa)
     suspend fun hapusSatuSiswa(id: Long)
 }
+
+class FirebaseRepositorySiswa : RepositorySiswa {
+    private val db = FirebaseFirestore.getInstance()
+    private val collection = db.collection("siswa")
+
