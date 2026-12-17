@@ -1,5 +1,8 @@
 package com.example.pert14.repositori
 
+import com.example.pert14.modeldata.Siswa
+import com.google.firebase.firestore.FirebaseFirestore
+import kotlinx.coroutines.tasks.await
 
 interface RepositoriSiswa {
     suspend fun getDataSiswa(): List<Siswa>
